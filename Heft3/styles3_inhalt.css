@@ -80,25 +80,12 @@ img {
 @media screen and (min-width: 40em) {
     
     #holder {
-
         width: 75%;
-        flex-wrap:wrap;
         margin: 0 auto;
-    }
-
-    header {
-        width: 100%;
-        padding: 1rem 0;
     }
 
     .headline {
         font-size: 2rem;
-    }
-
-    nav
-    {
-        flex-basis: 33%;
-        padding: 0 1rem ;
     }
 
     nav ul {
