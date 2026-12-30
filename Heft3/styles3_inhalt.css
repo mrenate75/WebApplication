@@ -108,11 +108,6 @@ img {
         color: white;
     }
 
-    main {
-        flex: 1;
-        min-width: 66%;  
-    }
-
     main p {
         font-size: 1rem;
         line-height: 1.4rem;;
